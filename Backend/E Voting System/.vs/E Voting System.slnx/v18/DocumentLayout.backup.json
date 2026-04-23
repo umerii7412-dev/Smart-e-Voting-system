@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|d:\\viisual studio project\\e-voting system\\backend\\e voting system\\controllers\\votecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|solutionrelative:controllers\\votecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|d:\\viisual studio project\\e-voting system\\backend\\e voting system\\dtos\\votedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|solutionrelative:dtos\\votedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|d:\\viisual studio project\\e-voting system\\backend\\e voting system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|d:\\viisual studio project\\e-voting system\\backend\\e voting system\\hubs\\votehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|solutionrelative:hubs\\votehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|d:\\viisual studio project\\e-voting system\\backend\\e voting system\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|d:\\viisual studio project\\e-voting system\\backend\\e voting system\\dtos\\candidatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|solutionrelative:dtos\\candidatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|d:\\viisual studio project\\e-voting system\\backend\\e voting system\\controllers\\politicalpartycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|solutionrelative:controllers\\politicalpartycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|d:\\viisual studio project\\e-voting system\\backend\\e voting system\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|d:\\viisual studio project\\e-voting system\\backend\\e voting system\\dtos\\electiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|solutionrelative:dtos\\electiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|d:\\viisual studio project\\e-voting system\\backend\\e voting system\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|d:\\viisual studio project\\e-voting system\\backend\\e voting system\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|solutionrelative:dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|d:\\viisual studio project\\e-voting system\\backend\\e voting system\\migrations\\20260417060358_addcandidateapprovalfield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5EC1FF7-2FA2-50D3-1649-ACC26F6B7D99}|E Voting System.csproj|solutionrelative:migrations\\20260417060358_addcandidateapprovalfield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VoteHub.cs",
+              "DocumentMoniker": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Hubs\\VoteHub.cs",
+              "RelativeDocumentMoniker": "Hubs\\VoteHub.cs",
+              "ToolTip": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Hubs\\VoteHub.cs",
+              "RelativeToolTip": "Hubs\\VoteHub.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T05:59:58.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T06:41:32.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PoliticalPartyController.cs",
+              "DocumentMoniker": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Controllers\\PoliticalPartyController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PoliticalPartyController.cs",
+              "ToolTip": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Controllers\\PoliticalPartyController.cs",
+              "RelativeToolTip": "Controllers\\PoliticalPartyController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwBYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T05:51:07.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
+              "ToolTip": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwGcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T07:29:09.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VoteController.cs",
+              "DocumentMoniker": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Controllers\\VoteController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VoteController.cs",
+              "ToolTip": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Controllers\\VoteController.cs",
+              "RelativeToolTip": "Controllers\\VoteController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAIwGoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T06:59:11.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAUwJQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T06:17:29.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260417060358_AddCandidateApprovalField.cs",
+              "DocumentMoniker": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Migrations\\20260417060358_AddCandidateApprovalField.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260417060358_AddCandidateApprovalField.cs",
+              "ToolTip": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Migrations\\20260417060358_AddCandidateApprovalField.cs",
+              "RelativeToolTip": "Migrations\\20260417060358_AddCandidateApprovalField.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T06:03:58.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VoteDto.cs",
+              "DocumentMoniker": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\DTOs\\VoteDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\VoteDto.cs",
+              "ToolTip": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\DTOs\\VoteDto.cs",
+              "RelativeToolTip": "DTOs\\VoteDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:56:55.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CandidateDto.cs",
+              "DocumentMoniker": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\DTOs\\CandidateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CandidateDto.cs",
+              "ToolTip": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\DTOs\\CandidateDto.cs",
+              "RelativeToolTip": "DTOs\\CandidateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:56:08.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ElectionDto.cs",
+              "DocumentMoniker": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\DTOs\\ElectionDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ElectionDto.cs",
+              "ToolTip": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\DTOs\\ElectionDto.cs",
+              "RelativeToolTip": "DTOs\\ElectionDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:54:58.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthDTOs.cs",
+              "DocumentMoniker": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\DTOs\\AuthDTOs.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuthDTOs.cs",
+              "ToolTip": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\DTOs\\AuthDTOs.cs",
+              "RelativeToolTip": "DTOs\\AuthDTOs.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:51:52.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\VIisual studio project\\E-Voting System\\Backend\\E Voting System\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAUwFEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T10:57:46.225Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
